@@ -1,5 +1,10 @@
 # Setup
-Nach dem Klonen einmalig
-`
+Nach dem Klonen einmalig: 
+
+``` bash
 uv sync
-`
+```
+### Pakete hinzufügen
+```bash
+uv add <paketname>
+```

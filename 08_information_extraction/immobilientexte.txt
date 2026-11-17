@@ -1,0 +1,299 @@
+[ANZEIGE 001]
+Schöne helle 3-Zimmer-Wohnung in Stuttgart-West zu vermieten. Die Wohnung verfügt über ca. 85 qm Wohnfläche, einen Balkon und eine moderne Einbauküche. Das Badezimmer wurde kürzlich renoviert. Die Kaltmiete beträgt 1.150 Euro monatlich zuzüglich Nebenkosten. Gute Verkehrsanbindung und Einkaufsmöglichkeiten in unmittelbarer Nähe.
+
+[ANZEIGE 002]
+Zum Verkauf steht ein freistehendes Einfamilienhaus in ruhiger Wohnlage in München-Pasing. Das Haus bietet 145 qm Wohnfläche, 5 Zimmer sowie einen großzügigen Garten mit Terrasse. Grundstücksgröße ca. 520 qm. Kaufpreis 895.000 Euro. Garage vorhanden. Ideal für Familien.
+
+[ANZEIGE 003]
+Ab sofort vermieten wir eine gemütliche 2-Zimmer-Wohnung in Berlin-Neukölln. Die Wohnung ist ca. 58 qm groß und befindet sich im dritten Obergeschoss eines gepflegten Mehrfamilienhauses. Kaltmiete 780 Euro. Einbauküche vorhanden, Haustiere nach Absprache möglich.
+
+[ANZEIGE 004]
+Attraktive Eigentumswohnung in Hamburg-Eimsbüttel zu verkaufen. 92 qm, drei Zimmer, großzügiger Wohnbereich und Balkon mit Blick ins Grüne. Die Wohnung befindet sich in einem sehr guten Zustand. Kaufpreis 465.000 Euro. Tiefgaragenstellplatz kann zusätzlich erworben werden.
+
+[ANZEIGE 005]
+Moderne Neubauwohnung in Köln-Deutz. Die 4-Zimmer-Wohnung verfügt über 110 qm Wohnfläche, Fußbodenheizung, bodentiefe Fenster und einen großen Balkon. Erstbezug nach Fertigstellung. Kaltmiete 1.590 Euro plus Nebenkosten. Aufzug im Haus vorhanden.
+
+[ANZEIGE 006]
+Kleines Einfamilienhaus mit Charme in Leipzig zu verkaufen. Wohnfläche 105 qm, drei Schlafzimmer, Wohnzimmer mit Kamin und Küche. Das Grundstück umfasst 380 qm. Das Haus ist teilweise renovierungsbedürftig. Preisvorstellung 289.000 Euro.
+
+[ANZEIGE 007]
+Helle Dachgeschosswohnung in Frankfurt am Main, Bornheim, ab Dezember zu vermieten. 67 qm, zwei Zimmer, offene Küche und ein modernes Bad mit Dusche. Die Wohnung hat eine schöne Dachterrasse. Kaltmiete 990 Euro. Keine Haustiere erwünscht.
+
+[ANZEIGE 008]
+Großzügiges Reihenmittelhaus in Nürnberg-Süd zu verkaufen. Das Objekt bietet 125 qm Wohnfläche auf drei Etagen, vier Zimmer, Gäste-WC und einen kleinen Garten. Baujahr 1998. Kaufpreis 425.000 Euro. Stellplatz direkt vor dem Haus.
+
+[ANZEIGE 009]
+Gemütliche Studentenwohnung in Dresden-Neustadt. Ein Zimmer mit separater Küche, insgesamt 32 qm. Die Wohnung ist möbliert und ab sofort verfügbar. Monatliche Warmmiete 590 Euro inklusive Heizung und Wasser. Straßenbahn und Universität schnell erreichbar.
+
+[ANZEIGE 010]
+Exklusive Villa in Düsseldorf-Oberkassel zu verkaufen. 240 qm Wohnfläche, sechs Zimmer, hochwertige Ausstattung und großzügiger Garten mit Pool. Grundstück 850 qm. Kaufpreis 1.850.000 Euro. Besichtigung nach Vereinbarung.
+
+[ANZEIGE 011]
+3-Zimmer-Wohnung in Hannover-Linden zu vermieten. Die Wohnung hat 78 qm, ein Tageslichtbad, eine Einbauküche und einen Balkon. Kaltmiete 890 Euro zuzüglich Betriebskosten. Ruhige Seitenstraße, Einkaufsmöglichkeiten fußläufig erreichbar.
+
+[ANZEIGE 012]
+Renoviertes Bauernhaus in der Nähe von Freiburg im Breisgau zu verkaufen. Großzügige 180 qm Wohnfläche, sechs Zimmer und ein Grundstück von 1.200 qm. Besonders geeignet für Naturliebhaber. Kaufpreis 620.000 Euro. Nebengebäude vorhanden.
+
+[ANZEIGE 013]
+Schöne 2-Zimmer-Wohnung in Mannheim-Schwetzingerstadt. Ca. 54 qm, Laminatboden, Einbauküche und Kellerraum. Die Wohnung liegt im zweiten Stock. Kaltmiete 720 Euro monatlich. Ab 01.01. bezugsfrei.
+
+[ANZEIGE 014]
+Einfamilienhaus in Dortmund-Hombruch zu verkaufen. Das Haus wurde 2005 gebaut und verfügt über 155 qm Wohnfläche sowie vier Schlafzimmer. Das Grundstück ist 460 qm groß. Doppelgarage vorhanden. Kaufpreis 498.000 Euro.
+
+[ANZEIGE 015]
+Moderne 1-Zimmer-Wohnung in Berlin-Mitte zu vermieten. 38 qm Wohnfläche, möbliert, mit Pantryküche und Duschbad. Ideal für Berufspendler oder Studierende. Warmmiete 850 Euro. Gute Anbindung an öffentliche Verkehrsmittel.
+
+[ANZEIGE 016]
+Freundliche Doppelhaushälfte in Karlsruhe-Durlach sucht neue Eigentümer. 135 qm Wohnfläche, fünf Zimmer, Garten und Terrasse. Das Haus ist gepflegt und verfügt über eine Garage. Kaufpreis 535.000 Euro.
+
+[ANZEIGE 017]
+Geräumige 4-Zimmer-Wohnung in Heilbronn. 102 qm, Balkon, Gäste-WC und separates Kellerabteil. Die Wohnung wird für 1.080 Euro Kaltmiete angeboten. Ruhige Lage in der Nähe des Stadtgartens.
+
+[ANZEIGE 018]
+Baugrundstück in Potsdam-Babelsberg zu verkaufen. Grundstücksfläche 650 qm, erschlossen und kurzfristig bebaubar. Ruhige Lage mit guter Verbindung nach Berlin. Kaufpreis 395.000 Euro.
+
+[ANZEIGE 019]
+Schöne Altbauwohnung in Bremen-Schwachhausen. 88 qm, drei Zimmer, hohe Decken und originaler Holzdielenboden. Ein Balkon ist vorhanden. Kaltmiete 1.050 Euro. Gepflegtes Mehrfamilienhaus aus der Jahrhundertwende.
+
+[ANZEIGE 020]
+Familienfreundliches Haus in Münster-Gievenbeck zu verkaufen. 160 qm Wohnfläche, fünf Zimmer, zwei Bäder und ein großer Garten. Baujahr 2010. Grundstück 600 qm. Kaufpreis 690.000 Euro.
+
+[ANZEIGE 021]
+Ab sofort verfügbar: Helle 2-Zimmer-Wohnung in Bonn-Zentrum. Wohnfläche 62 qm, offene Küche, modernes Badezimmer und kleiner Balkon. Kaltmiete 820 Euro. Ein Aufzug ist im Gebäude vorhanden.
+
+[ANZEIGE 022]
+Sanierungsbedürftiges Mehrfamilienhaus in Chemnitz zu verkaufen. Insgesamt ca. 320 qm Wohnfläche auf vier Etagen. Grundstücksfläche 480 qm. Interessant für Kapitalanleger. Kaufpreis 275.000 Euro.
+
+[ANZEIGE 023]
+Gemütliches Reihenhaus in Mainz-Gonsenheim. 118 qm Wohnfläche, vier Zimmer und ein kleiner Garten. Die Immobilie verfügt über eine Einbauküche und einen Stellplatz. Kaufpreis 449.000 Euro. Gepflegter Zustand.
+
+[ANZEIGE 024]
+Schicke Neubauwohnung in Wiesbaden-Biebrich zu vermieten. 75 qm, drei Zimmer, Fußbodenheizung und Balkon. Erstbezug. Kaltmiete 1.180 Euro plus Nebenkosten. Tiefgaragenstellplatz optional.
+
+[ANZEIGE 025]
+Großzügiges Einfamilienhaus in Augsburg-Hochzoll. 175 qm Wohnfläche, sechs Zimmer, Wintergarten und Garage. Das Grundstück umfasst 720 qm. Ruhige Lage in einem gewachsenen Wohngebiet. Kaufpreis 745.000 Euro.
+
+[ANZEIGE 026]
+Studenten aufgepasst! Möbliertes Apartment in Heidelberg-Neuenheim zu vermieten. 28 qm, kleine Küche, Bad und Schlafbereich. Warmmiete 650 Euro. Universität in wenigen Minuten erreichbar. Ab sofort verfügbar.
+
+[ANZEIGE 027]
+Attraktive 3-Zimmer-Eigentumswohnung in Lübeck-St. Jürgen. Wohnfläche 82 qm, Balkon, Einbauküche und Tiefgaragenstellplatz. Gepflegte Wohnanlage mit Aufzug. Kaufpreis 319.000 Euro.
+
+[ANZEIGE 028]
+Doppelhaushälfte in Braunschweig zu vermieten. 120 qm, vier Zimmer, Terrasse und Garten. Die monatliche Kaltmiete beträgt 1.350 Euro. Garage vorhanden. Haustiere nach vorheriger Absprache.
+
+[ANZEIGE 029]
+Schöne Altbauwohnung in Regensburg-Innenstadt zu verkaufen. 96 qm, drei Zimmer, hohe Decken und große Fenster. Die Wohnung befindet sich in einem denkmalgeschützten Gebäude. Kaufpreis 520.000 Euro.
+
+[ANZEIGE 030]
+Kleines Reihenendhaus in Wuppertal-Elberfeld zu verkaufen. 98 qm Wohnfläche, vier Zimmer und ein Garten mit ca. 180 qm. Das Haus ist teilweise renoviert. Kaufpreis 249.000 Euro.
+
+[ANZEIGE 031]
+Helle 4-Zimmer-Wohnung in Ulm zu vermieten. 95 qm, Balkon mit Aussicht, Einbauküche und Badewanne. Kaltmiete 1.090 Euro. Ruhige Wohnanlage mit Spielplatz. Einkaufsmöglichkeiten in der Nähe.
+
+[ANZEIGE 032]
+Modernisiertes Einfamilienhaus in Saarbrücken zu verkaufen. 140 qm Wohnfläche, fünf Zimmer und ein Grundstück von 550 qm. Neue Heizungsanlage und modernisierte Fenster. Kaufpreis 385.000 Euro.
+
+[ANZEIGE 033]
+Kleine Dachgeschosswohnung in Aachen zu vermieten. 45 qm, zwei Zimmer, offene Küche und Badezimmer mit Fenster. Kaltmiete 610 Euro. Die Wohnung befindet sich in einem gepflegten Altbau.
+
+[ANZEIGE 034]
+Exklusives Penthouse in Stuttgart-Mitte zu verkaufen. 135 qm Wohnfläche, vier Zimmer und eine großzügige Dachterrasse mit Panoramablick. Hochwertige Ausstattung und zwei Tiefgaragenplätze. Kaufpreis 1.150.000 Euro.
+
+[ANZEIGE 035]
+Großes Grundstück mit älterem Wohnhaus in Rostock zu verkaufen. Grundstück 950 qm, Wohnfläche des Hauses ca. 110 qm. Das Gebäude ist renovierungsbedürftig. Kaufpreis 320.000 Euro.
+
+[ANZEIGE 036]
+Schöne 3-Zimmer-Wohnung in Karlsruhe-Weststadt. 76 qm, Parkettboden, Balkon und Einbauküche. Kaltmiete 950 Euro. Die Wohnung liegt im ersten Obergeschoss und ist ab Februar frei.
+
+[ANZEIGE 037]
+Freistehendes Haus in Ingolstadt zu verkaufen. 165 qm Wohnfläche, fünf Zimmer, großer Garten und Doppelgarage. Baujahr 2015, moderne Ausstattung. Kaufpreis 780.000 Euro.
+
+[ANZEIGE 038]
+Möblierte 2-Zimmer-Wohnung in Hamburg-Altona zu vermieten. 55 qm, vollständig ausgestattet, Waschmaschine vorhanden. Warmmiete 1.180 Euro. Ideal für Berufstätige. Befristete Vermietung möglich.
+
+[ANZEIGE 039]
+Gepflegtes Mehrfamilienhaus in Magdeburg zu verkaufen. Acht Wohneinheiten mit insgesamt 560 qm Wohnfläche. Grundstück 720 qm. Teilweise modernisiert. Kaufpreis 690.000 Euro. Interessant als Kapitalanlage.
+
+[ANZEIGE 040]
+Schöne Doppelhaushälfte in Erlangen zu verkaufen. 130 qm Wohnfläche, vier Schlafzimmer, Terrasse und Garten. Das Haus wurde 2008 gebaut. Kaufpreis 575.000 Euro. Stellplatz vorhanden.
+
+[ANZEIGE 041]
+Gemütliche 2-Zimmer-Wohnung in Koblenz zu vermieten. Wohnfläche 51 qm, Laminat, Küche und Tageslichtbad. Die Kaltmiete beträgt 680 Euro. Balkon vorhanden. Ab sofort bezugsfrei.
+
+[ANZEIGE 042]
+Großzügiges Landhaus in der Nähe von Tübingen. 210 qm Wohnfläche, sieben Zimmer und ein Grundstück von 1.500 qm. Große Terrasse, Kamin und Garage. Kaufpreis 890.000 Euro.
+
+[ANZEIGE 043]
+Moderne Eigentumswohnung in Bielefeld-Schildesche zu verkaufen. 72 qm, drei Zimmer, Balkon und Tiefgaragenstellplatz. Baujahr 2017. Gepflegte Ausstattung. Kaufpreis 295.000 Euro.
+
+[ANZEIGE 044]
+Schöne 1-Zimmer-Wohnung in Leipzig-Zentrum zu vermieten. 34 qm, kleine Einbauküche und modernes Duschbad. Kaltmiete 520 Euro. Gute Lage für Studenten und Berufseinsteiger.
+
+[ANZEIGE 045]
+Familienhaus in Oldenburg zu verkaufen. Wohnfläche 148 qm, fünf Zimmer, zwei Badezimmer und ein schöner Garten. Grundstücksfläche 590 qm. Das Haus wurde regelmäßig renoviert. Kaufpreis 465.000 Euro.
+
+[ANZEIGE 046]
+Helle 3-Zimmer-Wohnung in Freiburg-Vauban. 84 qm, Fußbodenheizung, Balkon und offene Küche. Kaltmiete 1.250 Euro. Fahrradkeller und Aufzug vorhanden. Sehr gute Anbindung an die Straßenbahn.
+
+[ANZEIGE 047]
+Renovierungsbedürftiges Reihenhaus in Gelsenkirchen zu verkaufen. 105 qm Wohnfläche, vier Zimmer und kleiner Garten. Baujahr 1975. Kaufpreis 185.000 Euro. Ideal für handwerklich begabte Käufer.
+
+[ANZEIGE 048]
+Exklusive Maisonettewohnung in Düsseldorf-Pempelfort. 118 qm, vier Zimmer, zwei Bäder und Dachterrasse. Hochwertige Einbauküche inklusive. Kaltmiete 1.850 Euro. Aufzug vorhanden.
+
+[ANZEIGE 049]
+Baugrundstück in Nürnberg-Erlenstegen zu verkaufen. 780 qm, voll erschlossen und in ruhiger Wohnlage. Bebauung nach örtlichem Bebauungsplan möglich. Kaufpreis 560.000 Euro.
+
+[ANZEIGE 050]
+Kleines Einfamilienhaus in Flensburg zu verkaufen. 92 qm Wohnfläche, drei Zimmer, Küche und Bad. Grundstück 420 qm. Das Haus ist renovierungsbedürftig und bietet viel Gestaltungsspielraum. Kaufpreis 215.000 Euro.
+
+[ANZEIGE 051]
+Schöne 3-Zimmer-Wohnung in Berlin-Charlottenburg. 81 qm, Altbau mit hohen Decken, Parkett und Balkon. Die Wohnung ist ab sofort verfügbar. Kaltmiete 1.190 Euro. Einbauküche kann übernommen werden.
+
+[ANZEIGE 052]
+Neuwertiges Reihenhaus in Wiesbaden-Nordenstadt zu verkaufen. 145 qm Wohnfläche, fünf Zimmer, Garten und Garage. Baujahr 2019. Grundstück 310 qm. Kaufpreis 620.000 Euro.
+
+[ANZEIGE 053]
+Kleine Wohnung in Trier-Innenstadt zu vermieten. 40 qm, zwei Zimmer, Küche und Bad. Die Wohnung liegt zentral und verfügt über einen kleinen Balkon. Kaltmiete 560 Euro zuzüglich Nebenkosten.
+
+[ANZEIGE 054]
+Großzügiges Einfamilienhaus in Paderborn zu verkaufen. 185 qm Wohnfläche, sechs Zimmer, Wintergarten und großer Garten. Grundstück 800 qm. Kaufpreis 610.000 Euro. Garage und Carport vorhanden.
+
+[ANZEIGE 055]
+Moderne 2-Zimmer-Wohnung in Offenbach am Main zu vermieten. 59 qm, offene Küche, Balkon und Aufzug. Kaltmiete 870 Euro. Die S-Bahn-Station ist in fünf Minuten erreichbar.
+
+[ANZEIGE 056]
+Denkmalgeschütztes Fachwerkhaus in Celle zu verkaufen. 155 qm Wohnfläche, fünf Zimmer und Innenhof. Das Gebäude wurde teilweise saniert. Kaufpreis 310.000 Euro. Besonderes Objekt mit historischem Charakter.
+
+[ANZEIGE 057]
+Helle 4-Zimmer-Wohnung in Bochum-Ehrenfeld. 108 qm, großzügiger Wohnbereich, Balkon und Gäste-WC. Die Kaltmiete beträgt 1.150 Euro. Stellplatz kann angemietet werden.
+
+[ANZEIGE 058]
+Schönes Einfamilienhaus in Konstanz zu verkaufen. 170 qm Wohnfläche, fünf Zimmer und ein Grundstück mit 640 qm. Terrasse mit Seeblick. Kaufpreis 1.090.000 Euro. Besichtigung nach Vereinbarung.
+
+[ANZEIGE 059]
+Möblierte 1-Zimmer-Wohnung in Darmstadt zu vermieten. 30 qm, Küche, Bad und kleiner Balkon. Warmmiete 690 Euro inklusive Nebenkosten. Ideal für Studierende und Pendler.
+
+[ANZEIGE 060]
+Doppelhaushälfte in Osnabrück zu verkaufen. 128 qm Wohnfläche, vier Zimmer, Terrasse und Garten. Baujahr 2001. Grundstück 390 qm. Kaufpreis 398.000 Euro.
+
+[ANZEIGE 061]
+Attraktive 3-Zimmer-Wohnung in Berlin-Prenzlauer Berg. 79 qm, sanierter Altbau, Einbauküche und Balkon zum Innenhof. Kaltmiete 1.280 Euro. Ab Dezember verfügbar.
+
+[ANZEIGE 062]
+Mehrfamilienhaus mit fünf Wohneinheiten in Dortmund zu verkaufen. Gesamtwohnfläche 410 qm, Grundstück 600 qm. Das Objekt ist teilweise vermietet. Kaufpreis 570.000 Euro. Interessant für Investoren.
+
+[ANZEIGE 063]
+Schöne Erdgeschosswohnung in Mainz zu vermieten. 68 qm, drei Zimmer und eine kleine Terrasse mit Gartenzugang. Kaltmiete 840 Euro. Kellerraum vorhanden. Ruhige Wohnlage.
+
+[ANZEIGE 064]
+Freistehendes Einfamilienhaus in Rosenheim zu verkaufen. 155 qm Wohnfläche, fünf Zimmer, Doppelgarage und großer Garten. Grundstück 700 qm. Kaufpreis 815.000 Euro.
+
+[ANZEIGE 065]
+Kleine Eigentumswohnung in Halle (Saale) zu verkaufen. 48 qm, zwei Zimmer, Küche und Bad. Die Wohnung ist vermietet und eignet sich als Kapitalanlage. Kaufpreis 115.000 Euro.
+
+[ANZEIGE 066]
+Schicke Neubauwohnung in Bonn-Beuel zu vermieten. 89 qm, drei Zimmer, Fußbodenheizung und Balkon. Kaltmiete 1.350 Euro. Aufzug und Tiefgarage vorhanden. Erstbezug.
+
+[ANZEIGE 067]
+Großes Landhaus in der Nähe von Passau zu verkaufen. 195 qm Wohnfläche, sechs Zimmer und 2.400 qm Grundstück. Ruhige Lage mit Blick auf die umliegenden Felder. Kaufpreis 495.000 Euro.
+
+[ANZEIGE 068]
+Gemütliche Dachgeschosswohnung in Wuppertal zu vermieten. 56 qm, zwei Zimmer, Einbauküche und Bad mit Dusche. Kaltmiete 650 Euro. Haustiere nach Absprache erlaubt.
+
+[ANZEIGE 069]
+Modernes Einfamilienhaus in Wolfsburg zu verkaufen. 150 qm Wohnfläche, fünf Zimmer, offene Küche und Garten. Baujahr 2020. Grundstück 480 qm. Kaufpreis 585.000 Euro.
+
+[ANZEIGE 070]
+Helle Altbauwohnung in München-Schwabing zu vermieten. 74 qm, drei Zimmer, hohe Decken und Fischgrätparkett. Kaltmiete 1.650 Euro. Balkon zum ruhigen Innenhof.
+
+[ANZEIGE 071]
+Reihenendhaus in Kassel-Bad Wilhelmshöhe zu verkaufen. 132 qm Wohnfläche, vier Zimmer, Terrasse und Garten. Garage vorhanden. Kaufpreis 415.000 Euro. Gepflegter Zustand.
+
+[ANZEIGE 072]
+Schöne 2-Zimmer-Wohnung in Potsdam zu vermieten. 60 qm, Balkon, Einbauküche und modernes Bad. Kaltmiete 890 Euro. Gute Verbindung nach Berlin und ruhige Umgebung.
+
+[ANZEIGE 073]
+Grundstück in ländlicher Lage bei Rosenheim zu verkaufen. Fläche 1.100 qm, erschlossen und für ein Einfamilienhaus geeignet. Schöne Aussicht auf die Berge. Kaufpreis 420.000 Euro.
+
+[ANZEIGE 074]
+Großzügige 5-Zimmer-Wohnung in Stuttgart-Vaihingen. 125 qm, zwei Bäder, Balkon und Einbauküche. Die Wohnung befindet sich in einem gepflegten Mehrfamilienhaus. Kaltmiete 1.590 Euro.
+
+[ANZEIGE 075]
+Kleines Ferienhaus an der Ostsee in Zingst zu verkaufen. 78 qm Wohnfläche, drei Zimmer und 450 qm Grundstück. Terrasse und Garten vorhanden. Kaufpreis 345.000 Euro. Geeignet als Ferienimmobilie.
+
+[ANZEIGE 076]
+Modernisierte 3-Zimmer-Wohnung in Mönchengladbach zu vermieten. 82 qm, neue Fenster, modernes Badezimmer und Balkon. Kaltmiete 790 Euro. Stellplatz vorhanden. Ab sofort verfügbar.
+
+[ANZEIGE 077]
+Großes Mehrfamilienhaus in Erfurt zu verkaufen. Sechs Wohneinheiten, insgesamt 470 qm Wohnfläche. Grundstück 690 qm. Teilweise saniert und langfristig vermietet. Kaufpreis 640.000 Euro.
+
+[ANZEIGE 078]
+Schöne Doppelhaushälfte in Landshut zu verkaufen. 142 qm, fünf Zimmer, Garten und Garage. Baujahr 2012. Grundstück 410 qm. Kaufpreis 645.000 Euro.
+
+[ANZEIGE 079]
+Helle 2-Zimmer-Wohnung in Frankfurt-Sachsenhausen zu vermieten. 63 qm, Parkett, Balkon und Einbauküche. Kaltmiete 1.050 Euro. Gute Anbindung an Innenstadt und Flughafen.
+
+[ANZEIGE 080]
+Sanierungsobjekt in Cottbus zu verkaufen. Einfamilienhaus mit 120 qm Wohnfläche und 850 qm Grundstück. Drei Schlafzimmer, Wohnzimmer und Küche. Kaufpreis 165.000 Euro. Ideal für Käufer mit Renovierungsplänen.
+
+[ANZEIGE 081]
+Exklusive 4-Zimmer-Wohnung in Hamburg-HafenCity zu verkaufen. 115 qm, bodentiefe Fenster, hochwertige Küche und Balkon mit Wasserblick. Kaufpreis 895.000 Euro. Tiefgaragenstellplatz inklusive.
+
+[ANZEIGE 082]
+Gemütliche 3-Zimmer-Wohnung in Jena zu vermieten. 71 qm, Balkon, Keller und Einbauküche. Die Kaltmiete beträgt 760 Euro. Straßenbahn und Einkaufsmöglichkeiten befinden sich in der Nähe.
+
+[ANZEIGE 083]
+Freistehendes Einfamilienhaus in Göppingen zu verkaufen. 160 qm Wohnfläche, fünf Zimmer und ein Grundstück von 680 qm. Große Terrasse und Doppelgarage. Kaufpreis 475.000 Euro.
+
+[ANZEIGE 084]
+Kleine möblierte Wohnung in Regensburg zu vermieten. 35 qm, ein Zimmer mit Kochnische und Bad. Warmmiete 720 Euro. Ideal für eine Einzelperson. Ab sofort verfügbar.
+
+[ANZEIGE 085]
+Großzügiges Reihenhaus in Hildesheim zu verkaufen. 138 qm Wohnfläche, fünf Zimmer und Garten. Baujahr 1995. Das Haus wurde laufend instand gehalten. Kaufpreis 365.000 Euro.
+
+[ANZEIGE 086]
+Neubau-Penthouse in Mannheim zu vermieten. 105 qm, drei Zimmer, große Dachterrasse und hochwertige Ausstattung. Fußbodenheizung und Aufzug vorhanden. Kaltmiete 1.750 Euro.
+
+[ANZEIGE 087]
+Schönes Bauernhaus mit Scheune in der Nähe von Ulm zu verkaufen. 190 qm Wohnfläche, sechs Zimmer und 1.800 qm Grundstück. Kaufpreis 530.000 Euro. Viel Platz für Hobby und Familie.
+
+[ANZEIGE 088]
+Helle 2-Zimmer-Wohnung in Lübeck zu vermieten. 57 qm, Einbauküche, Badewanne und Balkon. Die Wohnung befindet sich im zweiten Obergeschoss. Kaltmiete 690 Euro.
+
+[ANZEIGE 089]
+Modernes Reihenhaus in Ingolstadt zu verkaufen. 125 qm Wohnfläche, vier Zimmer, Garten und Stellplatz. Baujahr 2018. Grundstück 290 qm. Kaufpreis 515.000 Euro.
+
+[ANZEIGE 090]
+Attraktive Altbauwohnung in Köln-Ehrenfeld zu vermieten. 86 qm, drei Zimmer, hohe Decken und Holzdielen. Kaltmiete 1.120 Euro. Ein Balkon ist vorhanden. Gute Infrastruktur.
+
+[ANZEIGE 091]
+Mehrfamilienhaus in Kaiserslautern zu verkaufen. Sieben Wohneinheiten mit insgesamt 490 qm Wohnfläche. Grundstück 750 qm. Das Objekt ist überwiegend vermietet. Kaufpreis 585.000 Euro.
+
+[ANZEIGE 092]
+Schöne 3-Zimmer-Wohnung in Freiburg-Littenweiler. 80 qm, Balkon, Parkett und moderne Einbauküche. Kaltmiete 1.090 Euro. Ruhige Lage und gute Straßenbahnanbindung.
+
+[ANZEIGE 093]
+Einfamilienhaus mit großem Garten in Celle zu verkaufen. 145 qm Wohnfläche, vier Zimmer, Kamin und Garage. Grundstück 900 qm. Kaufpreis 395.000 Euro. Gepflegter Zustand.
+
+[ANZEIGE 094]
+Möblierte 2-Zimmer-Wohnung in Berlin-Friedrichshain zu vermieten. 52 qm, moderne Küche, Bad und Balkon. Warmmiete 1.250 Euro. Zeitlich befristete Vermietung möglich.
+
+[ANZEIGE 095]
+Baugrundstück in Ingolstadt zu verkaufen. Grundstücksfläche 580 qm, erschlossen und in einem ruhigen Wohngebiet gelegen. Geeignet für ein Einfamilienhaus. Kaufpreis 350.000 Euro.
+
+[ANZEIGE 096]
+Großzügige Eigentumswohnung in Aachen zu verkaufen. 105 qm, vier Zimmer, zwei Balkone und ein modernisiertes Badezimmer. Die Wohnung liegt im dritten Obergeschoss. Kaufpreis 365.000 Euro.
+
+[ANZEIGE 097]
+Schönes Einfamilienhaus in Bad Kreuznach zu verkaufen. 175 qm Wohnfläche, sechs Zimmer, Terrasse und Garten. Grundstück 740 qm. Kaufpreis 560.000 Euro. Doppelgarage vorhanden.
+
+[ANZEIGE 098]
+Helle 1-Zimmer-Wohnung in Nürnberg zu vermieten. 36 qm, separate Küche und Badezimmer. Die Wohnung ist frisch renoviert und ab sofort frei. Kaltmiete 490 Euro zuzüglich Nebenkosten.
+
+[ANZEIGE 099]
+Exklusive Doppelhaushälfte in Tübingen zu verkaufen. 155 qm Wohnfläche, fünf Zimmer, moderne Ausstattung und sonniger Garten. Baujahr 2016. Grundstück 430 qm. Kaufpreis 735.000 Euro.
+
+[ANZEIGE 100]
+Attraktive 3-Zimmer-Wohnung in Dresden-Blasewitz zu vermieten. 83 qm, großzügiges Wohnzimmer, Balkon und Einbauküche. Das Badezimmer verfügt über eine Badewanne. Kaltmiete 940 Euro. Stellplatz kann zusätzlich angemietet werden.

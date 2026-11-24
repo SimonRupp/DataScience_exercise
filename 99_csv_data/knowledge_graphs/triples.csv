@@ -1,0 +1,8 @@
+head,relation,tail
+PyTorch,is_a_type_of,Framework
+BERT,is_a_type_of,Transformer
+BERT,used_for_task,NLP
+ResNet,used_for_task,Computer_Vision
+ResNet,built_with_framework,PyTorch
+CNN,subfield_of,Computer_Vision
+NLP,subfield_of,AI

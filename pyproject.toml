@@ -6,12 +6,16 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.9.0",
+    "fastparquet>=2026.9.0",
+    "huggingface-hub>=2.4.0",
     "ipykernel>=7.4.0",
+    "kagglehub>=1.0.3",
     "matplotlib>=3.11.2",
     "ollama>=0.6.3",
     "openai>=3.52.0",
     "openai-codex>=0.169.0",
     "pandas>=3.0.6",
+    "pyarrow>=26.0.1",
     "pydantic>=2.14.3",
     "pypdf>=7.1.0",
     "python-dotenv>=1.2.4",
